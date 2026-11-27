@@ -1,0 +1,21 @@
+RESYON – FINALE EDITIERBARE LOGOANIMATION
+
+Designer: ZIP vollständig entpacken und die Ordnerstruktur beibehalten.
+
+ANSEHEN
+index.html im Browser öffnen. Neu starten spielt die komplette 8-Sekunden-Sequenz; der Regler erlaubt Einzelbildprüfung.
+resyon-logo-animated.svg ist eine eigenständige transparente SVG/SMIL-Animation.
+
+BEARBEITEN
+source/player.js: kontinuierlicher Renderer (Form, Pose, Augen, Deckkraft).
+source/motion.json: 480 editierbare Frame-Zustände.
+source/morph-config.json: letzter Hüpfer und Formwechsel beim Landen.
+source/liveliness-config.json: kurzer Blick und Aufmerken.
+assets/master-logo.svg: getrennte vier Rahmensegmente, zwei Augen und sechs Buchstaben.
+assets/*-original.pdf: originale Master-Vektoren mit nativen Gradient-Meshes aus dem Branding Guide.
+after-effects/import-fluid.jsx: in After Effects über File > Scripts > Run Script File ausführen; danach als eigenes .aep speichern.
+
+HERKUNFT UND GRENZEN
+Gestalterisch überarbeitete Animation, keine exakte Kopie des ursprünglichen MP4. Logo und Schriftzug stammen aus dem aktuellen Branding Guide. HTML interpoliert kontinuierlich; SVG/SMIL und AE-Daten enthalten 60-fps-Zustände. Übergangsfarben im AE-Skript vereinfacht; Glanzband nur SVG/HTML. AE-Ausführung hier nicht geprüft. Es wird keine native AEP-Datei mitgeliefert.
+
+Für die Arbeit immer diesen vollständigen Ordner verwenden; einzelne JS-Dateien benötigen die zugehörigen Daten und Assets. Es gibt keine externen Schriften oder Webbibliotheken als Laufzeitabhängigkeit.

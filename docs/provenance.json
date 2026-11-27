@@ -1,0 +1,22 @@
+{
+  "animation": "reconstruction",
+  "master": "original embedded vector artwork from Brand Guidelines page 11, form xref 383",
+  "gradient": "PDF: unchanged native meshes. SVG: tessellated source mesh triangles, averaged fills, seam overlap",
+  "sources": [
+    {
+      "name": "RESYON_Brand_Guidelines.pdf",
+      "sha256": "88dfda81c74d73dbdfe228b53164239f7fa7338a59615afee9301d326896dc38",
+      "bytes": 9318412
+    },
+    {
+      "name": "resyon-logo-animation-wink.mp4",
+      "sha256": "afd06a6a6e3bd22674c6897ef5af84467a312a4d8acbc665f9a12bf09ad6f6da",
+      "bytes": 199615
+    },
+    {
+      "name": "Resyon-Animationen.zip",
+      "sha256": "d2b2619f418d83ebc86255b0fef9a3c277d97ccb430060b3f2c1d62f9f9c6fa9",
+      "bytes": 7102
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "frames": [
+    154,
+    192
+  ],
+  "pose": "sine-squared pulse",
+  "rotation_max_degrees": -2,
+  "lift_max_px": 3,
+  "eye_gaze_frames": [
+    154,
+    182
+  ],
+  "eye_gaze_max_px": [
+    5,
+    4
+  ],
+  "resting_state": "exact current guide master; identical to preceding version"
+}

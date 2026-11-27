@@ -1,0 +1,9 @@
+AE-IMPORT V2 – KORREKTUR
+
+Der Variablenname transient wurde durch transitionLayers ersetzt: transient ist im älteren ECMAScript-3-Sprachumfang reserviert und verursachte den gemeldeten Syntaxfehler in Zeile 18.
+Zusätzlich werden Shape-Property-Verweise nach dem Hinzufügen einer Füllung neu geholt, da After Effects beim Ändern indizierter Gruppen vorhandene Verweise ungültig machen kann.
+Dateizugriff und Fehlermeldung enthalten jetzt konkretere Diagnosen.
+
+Prüfung: Der Fehler des Originals wurde mit einem Parser im ECMAScript-3-Modus reproduziert. Die korrigierte Datei wird gegen denselben Modus geprüft. After Effects selbst ist hier nicht verfügbar; eine erfolgreiche Ausführung oder vollständige AE-Kompatibilität wird deshalb nicht behauptet.
+
+Bitte das neue ZIP vollständig entpacken und after-effects/import-fluid.jsx über File > Scripts > Run Script File starten. Nicht source/player.js starten – dies ist die Browserfassung.

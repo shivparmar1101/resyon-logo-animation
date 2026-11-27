@@ -1,0 +1,42 @@
+[
+  {
+    "segment": 0,
+    "last_hop_start": 80,
+    "landing_frame": 116,
+    "form_transition_start": 108,
+    "form_transition_ms": 133.333,
+    "hop_height_px": 94.811,
+    "settle_scale": 1,
+    "path": "Cubic Hermite with zero arrival velocity; one final low hop; circle retained until final 8 frames"
+  },
+  {
+    "segment": 1,
+    "last_hop_start": 90,
+    "landing_frame": 126,
+    "form_transition_start": 118,
+    "form_transition_ms": 133.333,
+    "hop_height_px": 98.365,
+    "settle_scale": 1,
+    "path": "Cubic Hermite with zero arrival velocity; one final low hop; circle retained until final 8 frames"
+  },
+  {
+    "segment": 2,
+    "last_hop_start": 98,
+    "landing_frame": 134,
+    "form_transition_start": 126,
+    "form_transition_ms": 133.333,
+    "hop_height_px": 26.0,
+    "settle_scale": 1,
+    "path": "Cubic Hermite with zero arrival velocity; one final low hop; circle retained until final 8 frames"
+  },
+  {
+    "segment": 3,
+    "last_hop_start": 106,
+    "landing_frame": 142,
+    "form_transition_start": 134,
+    "form_transition_ms": 133.333,
+    "hop_height_px": 26.0,
+    "settle_scale": 1,
+    "path": "Cubic Hermite with zero arrival velocity; one final low hop; circle retained until final 8 frames"
+  }
+]
